@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Local Notes",
+        "description": "Adds a Notes page to the sidebar, where you keep lists of dated plain-text notes."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Local Notes is already set up."
+    }
+  }
+}
