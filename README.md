@@ -3,6 +3,11 @@
 A Notes page in the Home Assistant sidebar for keeping lists of dated, plain-text notes:
 house services done, HA changes, meter readings, events like a filter replacement.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sannylabs/hass-local-notes/main/docs/screenshot-dark.png">
+  <img alt="The Notes page: lists on the left, dated notes of the selected list on the right (sample notes)" src="https://raw.githubusercontent.com/sannylabs/hass-local-notes/main/docs/screenshot-light.png">
+</picture>
+
 - Make your own lists; rename or delete them.
 - Each note is plain text (line breaks kept) with a date, today by default.
 - Notes are shown newest first; search covers all lists.
