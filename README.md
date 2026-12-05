@@ -11,7 +11,7 @@ house services done, HA changes, meter readings, events like a filter replacemen
 - Make your own lists; rename or delete them.
 - Each note is plain text (line breaks kept) with a date, today by default.
 - Notes are shown newest first; search covers all lists.
-- Stored in `.storage/local_notes`, so normal HA backups include them.
+- Included in regular Home Assistant backups (see [Backup](#backup)).
 - Every HA user can open the page. There are no entities or actions.
 
 ## Install
@@ -27,6 +27,16 @@ A **Notes** item appears in the sidebar.
 
 Removing the integration removes the page but keeps your notes; adding it again
 brings them back.
+
+## Backup
+
+Your notes are saved in Home Assistant's own config folder, in `.storage/local_notes`.
+Nothing extra is needed to back them up:
+
+- Every regular Home Assistant backup includes them: automatic backups, and backups
+  made under **Settings → System → Backups** (full, or partial with Home Assistant
+  selected).
+- Restoring such a backup brings your notes back as they were at that time.
 
 ## Development
 
